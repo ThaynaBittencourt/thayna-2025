@@ -26,38 +26,45 @@ const isMobile = ref(false);
 // ─── Projetos ────────────────────────────────────────────────────
 const projects = [
   {
+    title: "Bellis",
+    category: "SaaS de gestão para salões e clínicas de estética",
+    year: "2026",
+    index: "01",
+    image: new URL("../assets/img/bellis.png", import.meta.url).href,
+  },
+  {
     title: "JáBusca",
     category: "Marketplace",
     year: "2026",
-    index: "01",
+    index: "02",
     image: new URL("../assets/img/JaBusca.png", import.meta.url).href,
   },
   {
     title: "Detran-PB",
     category: "Novo sistema detran da Paraíba",
     year: "2026",
-    index: "02",
+    index: "03",
     image: new URL("../assets/img/detranPb.png", import.meta.url).href,
   },
   {
     title: "SIGA",
     category: "Tela de Serviços do siga/IDEMA",
     year: "2026",
-    index: "02",
+    index: "04",
     image: new URL("../assets/img/idema.png", import.meta.url).href,
   },
   {
     title: "Docbuilder",
     category: "Sistema gerador de documentos com iA",
     year: "2025",
-    index: "03",
+    index: "05",
     image: new URL("../assets/img/Docbuilder.png", import.meta.url).href,
   },
   {
     title: "POSTO+",
     category: "Sistema Marketplace para Ubers & etc.",
     year: "2025",
-    index: "03",
+    index: "06",
     image: new URL("../assets/img/posto+.png", import.meta.url).href,
   },
 ];
