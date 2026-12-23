@@ -433,8 +433,7 @@ onUnmounted(() => {
             <span class="dot"></span> Residente em Natal, RN · Desenvolvedor Full Stack
           </div>
           <p class="hero-desc hero-line">
-            Desenvolvedor Full Stack especializado em
-            <em>Laravel</em>, <em>Vue.js</em> e automações com <em>n8n</em>.
+            Desenvolvedor Full Stack especializado em <em>Laravel</em>, <em>Vue.js</em>, <em>Animações 3D</em>, <em>UI/UX moderna</em>, <em>Saas</em> e automações com <em>n8n</em>.
           </p>
           <div class="hero-actions hero-line">
             <a href="#projetos" class="btn-primary">Ver projetos</a>
