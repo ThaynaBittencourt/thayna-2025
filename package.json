@@ -29,5 +29,11 @@
     "tw-animate-css": "^1.3.4",
     "vite": "^6.2.4",
     "vite-plugin-vue-devtools": "^7.7.2"
+  },
+  "allowScripts": {
+    "esbuild@0.25.5": true,
+    "@tailwindcss/oxide@4.1.10": true,
+    "@parcel/watcher@2.5.6": true,
+    "vue-demi@0.14.10": true
   }
 }
